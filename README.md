@@ -1,2 +1,3 @@
-# shuttle-up-assets
-Shuttle Up branding and application assets
+# Shuttle Up launcher
+
+Upload all files in this folder to the root of the public NourSz/shuttle-up-assets repository. Enable Pages from main / (root). Visit https://noursz.github.io/shuttle-up-assets/ and pin that page, before clicking Open registration. iPhone: Safari > Share > Add to Home Screen. Android: Chrome > menu > Add to home screen or Install app if offered. Remove old shortcut if desired. The launcher links to the existing production registration app; it does not embed it, redirect automatically, or contain player data. Registration requires internet. Device-specific icon/install behavior must be tested. No Apps Script changes required.
